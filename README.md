@@ -4,8 +4,7 @@ An unofficial desktop app for [Google Chat](http://chat.google.com) built with C
 
 ## Announcement
 
-This app is maintained for our personal use.  
-You may use this app as you wish, but we do not promise ongoing maintenance.
+Maintenance for this project will be discontinued due to stricter security regulations at my workplace, which no longer permit the use of Google Chat through external applications. For those who wish to continue using DM notifications via PWA on Chromium-based browsers, please use its successor, DM Notifier for Google Chat™ (https://github.com/KHiyowa/google-chat-dm-notifier). Thank you very much for your support over the years.
 
 ### What's new in v3.2.1
 
